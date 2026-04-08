@@ -507,37 +507,9 @@ const App: React.FC = () => {
             <p className="text-xl text-ink/30 font-medium">
               I have built big apps for over 7 years. I make sure they work for everyone.
             </p>
-            <div className="grid grid-cols-1 gap-8">
-              {[
-                {
-                  title: 'AI Helper',
-                  desc: 'I use AI to make apps work smarter and faster.',
-                  icon: Zap,
-                },
-                {
-                  title: 'Safe Design',
-                  desc: 'I keep your data safe with strong security.',
-                  icon: Lock,
-                },
-                {
-                  title: 'Modern Tools',
-                  desc: 'I use the best tools to build apps that can grow.',
-                  icon: Box,
-                },
-              ].map((item, i) => (
-                <div key={i} className="flex gap-8 items-start group">
-                  <div className="w-16 h-16 rounded-[1.5rem] glass border-accent/30 flex items-center justify-center text-accent shrink-0 group-hover:bg-accent group-hover:text-white transition-all shadow-sm">
-                    <item.icon className="w-7 h-7" />
-                  </div>
-                  <div className="text-left">
-                    <h4 className="text-3xl font-black mb-1 group-hover:text-accent transition-colors tracking-tight">
-                      {item.title}
-                    </h4>
-                    <p className="text-lg text-ink/40 font-medium leading-relaxed">{item.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
+            <p className="text-lg text-ink/50 font-medium leading-relaxed">
+              From startups to enterprises, I've delivered solutions that scale. My focus: clean code, security, and user experience.
+            </p>
           </div>
           <div className="glass p-12 rounded-section border-accent/30 shadow-2xl bg-gradient-to-br from-accent/[0.05] to-transparent reveal active relative overflow-hidden">
             <h3 className="text-4xl font-black mb-8 tracking-tight">Performance.</h3>
@@ -574,10 +546,54 @@ const App: React.FC = () => {
         </div>
       </section>
 
-      {/* Technologies Section */}
+      {/* Technologies & Tools Section */}
+      <section id="technologies" className="py-28 px-6 bg-accent/[0.02] border-y border-accent/10">
+        <div className="max-w-[1440px] mx-auto space-y-20">
+          <div className="text-center space-y-5 reveal active">
+            <h2 className="text-5xl md:text-8xl font-black tracking-tighter">Tools I Use.</h2>
+            <p className="text-xl text-ink/30 font-medium max-w-3xl mx-auto">
+              A complete tech stack built for scale, security, and performance.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal active">
+            {TECH_STACK.map((category, i) => {
+              const IconComponent = iconMap[category.icon];
+              return (
+                <div
+                  key={i}
+                  className="group glass p-10 rounded-[2.5rem] border-accent/20 hover:border-accent/50 transition-all shadow-xl hover:shadow-accent/20 hover:-translate-y-2"
+                >
+                  <div className="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center text-accent mb-6 group-hover:bg-accent group-hover:text-white transition-all">
+                    {IconComponent && <IconComponent className="w-7 h-7" />}
+                  </div>
+                  <h3 className="text-2xl font-black mb-4 group-hover:text-accent transition-colors">{category.title}</h3>
+                  <div className="space-y-2">
+                    {category.skills.map((skill, j) => (
+                      <div key={j} className="flex items-center gap-3">
+                        <div className="w-2 h-2 rounded-full bg-accent/60 group-hover:bg-accent transition-colors" />
+                        <span className="text-ink/60 font-medium group-hover:text-ink transition-colors">{skill}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="glass p-12 rounded-[2.5rem] border-accent/30 shadow-2xl bg-gradient-to-br from-accent/[0.05] to-transparent reveal active">
+            <h3 className="text-3xl font-black mb-4 tracking-tight">Why These Tools?</h3>
+            <p className="text-ink/50 text-lg leading-relaxed font-medium">
+              I choose technologies that solving real business problems. Each tool in my stack is production-proven, community-supported, and optimized for performance and security. This means faster development, reliable deployments, and apps that scale.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
       <section
         id="about"
-        className="py-28 px-6 bg-[color:var(--color-accent)]/2 border-y border-[color:var(--color-accent)]/10"
+        className="py-28 px-6 bg-[color:var(--color-accent)]/2 border-b border-[color:var(--color-accent)]/10"
       >
         <div className="max-w-[1440px] mx-auto space-y-20">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
