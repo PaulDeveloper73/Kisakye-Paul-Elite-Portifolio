@@ -1,147 +1,102 @@
-# Kisakye Paul | Full-Stack Software Developer & Web/App Developer
+# Kisakye Paul | Full-Stack Software Developer
 
-### Building Powerful Digital Solutions. Engineering Business Systems. Delivering Real-World Impact.
+<div align="center">
 
-I am **Kisakye Paul**, a Full-Stack Software Developer and Web & Mobile Application Developer specializing in designing, developing and deploying modern websites, business applications and custom software solutions.
+# **KISAKYE PAUL**
 
-I help businesses, startups, institutions and organizations transform ideas and operational challenges into reliable, secure, scalable and user-friendly digital products.
+### Full-Stack Software Developer | Web & Mobile App Developer
 
-My work focuses on more than just application development. I build practical systems that help organizations manage operations, automate workflows, organize information, improve productivity and make better business decisions.
+**Building Powerful Digital Solutions. Engineering Business Systems. Delivering Real-World Impact.**
 
-From professional websites and interactive web applications to industry-specific management systems and enterprise software, I combine technical expertise, business understanding and problem-solving to deliver solutions designed for real-world use.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/)
+[![Download CV](https://img.shields.io/badge/Download-My%20CV-2563eb?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/Kisakye_Paul_Professional_CV.pdf)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Projects-181717?style=for-the-badge&logo=github)](https://github.com/pauldeveloper73)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/256774185964)
 
-**I don't just build websites. I engineer digital solutions that help businesses operate better and grow.**
-
----
-
-## WHAT I BUILD
-
-| Service                             | Solutions                                                                                  |
-| ----------------------------------- | ------------------------------------------------------------------------------------------ |
-| **Website Development**             | Corporate websites, business websites, landing pages, portfolios and e-commerce platforms. |
-| **Full-Stack Web Applications**     | SaaS platforms, custom web applications, dashboards and interactive business platforms.    |
-| **Mobile Application Development**  | Cross-platform applications and mobile-first digital experiences.                          |
-| **Enterprise Software Development** | Custom ERP, CRM, HR, financial and operational management systems.                         |
-| **Industry-Specific Systems**       | School, pharmacy, veterinary, healthcare, inventory and business management applications.  |
-| **Financial & POS Systems**         | Sales management, invoicing, payments, financial reporting and point-of-sale solutions.    |
-| **API & Backend Development**       | REST APIs, database architecture, authentication and third-party integrations.             |
-| **CMS Development**                 | WordPress, Drupal and Joomla development, customization and maintenance.                   |
-| **Technical Support & Maintenance** | Bug fixing, security improvements, performance optimization, hosting and system upgrades.  |
+</div>
 
 ---
 
-## LIVE APPLICATIONS | PRODUCTION PROJECT SHOWCASE
+## About Me
 
-I develop software solutions that address practical business and institutional needs. Explore these live applications to experience my approach to interface design, application architecture, functionality and real-world problem-solving.
+I am a Software Developer specializing in designing, developing, and maintaining modern websites, web applications, and custom business software.
 
-### 01. School Management System
+My focus is on transforming business ideas, operational challenges, and organizational requirements into practical digital solutions that improve efficiency, streamline workflows, enhance user experiences, and support business growth.
 
-**A Digital Management Platform for Modern Educational Institutions**
+I work across frontend and backend development, database-driven applications, API integrations, content management systems, and website infrastructure. I value clean architecture, maintainable code, responsive interfaces, system reliability, security, and solutions designed around real-world business needs.
 
-<sub>LIVE APPLICATION</sub>
+I enjoy working with individuals, startups, established businesses, institutions, and organizations looking for dependable technology solutions.
 
-A school management solution designed to help educational institutions organize academic and administrative operations through a centralized digital platform.
+## Download My CV
 
-**Core focus areas:**
+Interested in my professional background, technical expertise, and work experience?
 
-- Student information and enrollment management
-- Academic and administrative operations
-- School records and information management
-- Centralized management dashboards
-- Streamlined institutional workflows
+**[DOWNLOAD MY LATEST CV (PDF)](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/Kisakye_Paul_Professional_Kisakye_Paul_Professional_CV.pdf)**
 
-**Explore the application:**
+For a copy of the CV directly from this repository, see [`public/Kisakye_Paul_Professional_CV.pdf`](./public/Kisakye_Paul_Professional_CV.pdf).
 
-[🚀 Launch School Management System](https://pauldeveloper73.github.io/school-app/)
+## What I Do
 
-**Project category:** Education Technology | School Management | Business Automation
+| Service                        | Description                                                                                                 |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------- |
+| Website Development            | Modern, responsive business websites, corporate websites, landing pages and portfolio websites.             |
+| Web Application Development    | Custom web applications designed around business processes and operational requirements.                    |
+| Business Management Systems    | Tailored systems for schools, pharmacies, veterinary clinics, finance, inventory, sales and administration. |
+| Frontend Development           | Interactive, responsive and accessible user interfaces using modern frontend technologies.                  |
+| Backend Development            | Server-side applications, business logic, authentication, API development and integrations.                 |
+| Database Development           | Database design, data management, SQL queries, optimization and application integration.                    |
+| CMS Development                | WordPress development, customization, maintenance and website management.                                   |
+| Website Maintenance & Security | Website optimization, backups, SSL, security updates, troubleshooting and technical support.                |
+| Deployment & Infrastructure    | Hosting configuration, domain management, DNS, server migration and deployment support.                     |
 
----
+## Live Applications & Projects
 
-### 02. Salary Calculator
+Explore selected applications I have designed and developed to demonstrate practical software engineering, business automation, and problem-solving capabilities.
 
-**A Professional Salary Computation & Financial Calculation Application**
+### 1. School Management System
 
-<sub>LIVE APPLICATION</sub>
+**Education Technology | School Administration | Business Automation**
 
-A salary calculation application designed to simplify salary computations through structured inputs, automated calculations and clear financial results.
+A school management application designed to support digital school operations, organize information, and streamline administrative and academic workflows.
 
-**Core focus areas:**
+**[View Live Application](https://pauldeveloper73.github.io/school-app/)**
 
-- Salary input management
-- Allowances and deductions
-- Automated salary calculations
-- Financial breakdowns
-- Clear calculation results
+### 2. PharmaPro — Pharmacy Management System
 
-**Explore the application:**
+**Healthcare Technology | Pharmacy Management | POS & Inventory**
 
-[🚀 Launch Salary Calculator](https://pauldeveloper73.github.io/salary-calculator/)
+A pharmacy management application designed to support pharmacy operations through product and inventory management, point-of-sale workflows, sales operations, and business visibility.
 
-**Project category:** Financial Technology | Payroll Tools | Business Utilities
+**[View Live Application](https://pauldeveloper73.github.io/pharmacy-app/)**
 
----
+### 3. VetProCare — Veterinary Management System
 
-### 03. PharmaPro – Pharmacy Management System
+**Veterinary Technology | Clinic Management | Business Operations**
 
-**A Smart Pharmacy Management & Point-of-Sale Solution**
+A veterinary clinic management application designed to organize animal-care records, clinic workflows, inventory, sales, and day-to-day operational activities.
 
-<sub>LIVE APPLICATION</sub>
+**[View Live Application](https://pauldeveloper73.github.io/vet-app/)**
 
-A pharmacy management application designed to support pharmacy operations by bringing essential business workflows into one centralized digital environment.
+### 4. Salary Calculator
 
-**Core focus areas:**
+**Financial Technology | Payroll Tools | Business Utilities**
 
-- Pharmacy inventory management
-- Medicine and product management
-- Point-of-sale workflows
-- Sales and transaction management
-- Business monitoring and reporting
+A salary calculation application that demonstrates automated financial calculations and salary breakdown workflows.
 
-**Explore the application:**
+**[View Live Application](https://pauldeveloper73.github.io/salary-calculator/)**
 
-[🚀 Launch PharmaPro](https://pauldeveloper73.github.io/pharmacy-app/)
+> These links showcase live portfolio applications. Their deployed functionality may differ from a fully configured production environment with live backend services, databases, authentication, and integrations.
 
-**Project category:** Healthcare Technology | Pharmacy Management | POS & Inventory
-
----
-
-### 04. VetProCare – Veterinary Management System
-
-**A Veterinary Clinic, Animal Care & Business Management Solution**
-
-<sub>LIVE APPLICATION</sub>
-
-A veterinary management application designed to support veterinary clinics and animal-care businesses with organized digital workflows.
-
-**Core focus areas:**
-
-- Veterinary clinic operations
-- Animal and patient records
-- Veterinary service management
-- Inventory and business operations
-- Sales and management workflows
-
-**Explore the application:**
-
-[🚀 Launch VetProCare](https://pauldeveloper73.github.io/vet-app/)
-
-**Project category:** Veterinary Technology | Clinic Management | Business Operations
-
----
-
-## TECHNICAL EXPERTISE
-
-I use modern technologies and proven development practices to build solutions based on project requirements, business objectives and long-term maintainability.
+## Technical Skills & Expertise
 
 ### Frontend Development
 
+- JavaScript
+- TypeScript
 - React.js
 - Next.js
-- React Native
-- TypeScript
-- JavaScript (ES6+)
-- HTML5 & CSS3
+- HTML5
+- CSS3
 - Tailwind CSS
 - Bootstrap
 - jQuery
@@ -154,131 +109,148 @@ I use modern technologies and proven development practices to build solutions ba
 - PHP
 - Laravel
 - REST API Development
-- Authentication & Authorization
-- Business Logic & Workflow Automation
-- Third-Party API Integrations
+- JSON Data Handling
+- API Integration
 
 ### Database Technologies
 
-- MongoDB
 - MySQL
 - MariaDB
 - PostgreSQL
-- Firebase
-- Convex
-- Database Design & Optimization
-- Data Validation & Integrity
+- MongoDB
+- SQL Database Design and Management
 
-### Tools & Deployment
+### Content Management Systems
 
-- Git & GitHub
-- GitHub Actions
-- npm
-- Vitest & Jest
-- ESLint & Prettier
-- Vercel
-- Netlify
-- GitHub Pages
-- cPanel & Hosting Management
-- DNS & SSL Configuration
+- WordPress
+- Joomla
+- Drupal
 
----
+### Development Tools & Practices
 
-## HOW I ADD VALUE TO YOUR BUSINESS
+- Git and GitHub
+- Responsive Web Design
+- Application Debugging
+- Database Optimization
+- Website Performance Optimization
+- System Maintenance
+- Technical Documentation
+- Testing and Troubleshooting
 
-### Business-First Development
+### Hosting, Networking & Infrastructure
 
-I take time to understand your business objectives, challenges and operational requirements before recommending a technical solution.
+- cPanel and Web Hosting Management
+- Domain and DNS Configuration
+- SSL Installation and Management
+- Website Backups and Recovery
+- Server Migration
+- Email and FTP Account Management
+- Network Configuration
+- Hardware and Software Troubleshooting
 
-### Complete Software Development
+## Professional Experience
 
-I can handle frontend development, backend engineering, database design, API integrations, testing and deployment.
+### Website Developer — Premier Advertising & Media
 
-### Scalable Architecture
+**2020 – 2024**
 
-I prioritize maintainable code, structured databases, reusable components and flexible architectures that support future development.
+- Developed, maintained, and enhanced websites for business and organizational requirements.
+- Implemented website improvements and resolved frontend and backend issues using CSS, JavaScript, and PHP.
+- Performed website speed optimization and database maintenance.
+- Managed SSL installation, website security upgrades, backups, and software updates.
+- Configured Google Search Console, Google Analytics reporting, Google Maps, CAPTCHA, and third-party scripts.
+- Managed domains, hosting, DNS support, server migration, FTP accounts, and email accounts.
+- Diagnosed and resolved website, server, database, and hosting-related issues.
+- Supported website reliability through regular maintenance, troubleshooting, and optimization.
 
-### Security & Reliability
+### Assistant System Administrator — Brain Media Solutions
 
-I consider authentication, authorization, input validation, data integrity, error handling and application security throughout development.
+**2019**
 
-### Performance & User Experience
+- Assisted with information system development using PHP, MySQL, and Bootstrap.
+- Configured and maintained computer hardware and software.
+- Provided technical troubleshooting and user support.
+- Assisted with training, data entry, resource sharing, and mobile application configuration.
 
-I focus on responsive interfaces, efficient workflows, optimized application performance and intuitive user experiences.
+### Assistant System Administrator — Tendoz Pharmacy, Bweyogerere
 
-### Long-Term Partnership
+**2016 – 2018**
 
-I support continued development through maintenance, troubleshooting, technical improvements, feature expansion and ongoing support agreements.
+- Supported computer hardware and software configuration.
+- Assisted with application development and report generation.
+- Supported local communication systems and IP address configuration.
+- Performed system maintenance and troubleshooting.
 
----
+### Teacher — New Way Nursery & Primary School
 
-## MY DEVELOPMENT PROCESS
+**2018**
 
-| Stage                    | Delivery Approach                                                      |
-| ------------------------ | ---------------------------------------------------------------------- |
-| **01. Discovery**        | Understand your idea, business requirements, users and objectives.     |
-| **02. Planning**         | Define features, architecture, technology stack and milestones.        |
-| **03. UI/UX Design**     | Create intuitive interfaces and efficient user workflows.              |
-| **04. Development**      | Build frontend, backend, databases and integrations.                   |
-| **05. Testing**          | Validate functionality, security, responsiveness and performance.      |
-| **06. Deployment**       | Configure production environments and launch the solution.             |
-| **07. Support & Growth** | Maintain, improve and extend the application as your business evolves. |
+- Supported teaching and learning activities.
+- Applied communication, logical thinking, organization, and time-management skills.
+- Assisted with report-generation activities.
 
----
+### IT Intern — HackShades Company Ltd
 
-## WHO I WORK WITH
+**April 2017 – July 2017**
 
-I welcome opportunities to collaborate with:
+- Assisted with computer repair and maintenance.
+- Participated in website and application development.
+- Supported local network and printer configuration.
+- Assisted with remote technical support using TeamViewer.
 
-- Business owners looking to digitize their operations.
-- Startups and entrepreneurs developing new products.
-- SMEs requiring custom management systems.
-- Schools and educational institutions.
-- Pharmacies, clinics and healthcare businesses.
-- Veterinary clinics and animal-care organizations.
-- Companies seeking enterprise application development.
-- Software agencies requiring development partnerships.
-- International organizations seeking remote development talent.
+## Education
 
-### PROJECT ENGAGEMENT OPTIONS
+**Bachelor of Information Technology and Computing**  
+Kyambogo University | 2015 – 2018
 
-- Custom software development
-- Fixed-scope development projects
-- Long-term development contracts
-- Dedicated development engagements
-- Application modernization and upgrades
-- Technical consulting and implementation
-- Website and application maintenance
-- Full-time and remote software development opportunities
+**Uganda Advanced Certificate of Education (UACE)**  
+Iganga High School | 2013 – 2014
 
----
+**Uganda Certificate of Education (UCE)**  
+Green Fields High School | 2007 – 2011
 
-## LET'S BUILD YOUR NEXT DIGITAL SOLUTION
+## Professional Strengths
 
-Do you need a professional website, a custom business management system, a complete web application or an experienced developer to help execute a large software project?
+- Analytical thinking and problem-solving.
+- Software development and technical troubleshooting.
+- Communication and interpersonal skills.
+- Teamwork and collaboration.
+- Project planning and organization.
+- Adaptability and continuous learning.
+- Ability to work independently and meet deadlines.
+- User support, technical training, and documentation.
 
-I am available to discuss your requirements, understand your objectives and help turn your ideas into practical, reliable digital solutions.
+## Let's Work Together
 
-Whether you are building a startup product, automating an established business or developing an enterprise platform, let's explore how technology can help you achieve your goals.
+I am open to opportunities involving:
 
-### CONTACT & PROFESSIONAL CONNECTIONS
+- Full-Stack Software Development.
+- Web and Mobile Application Development.
+- Enterprise and Business Management Systems.
+- Custom Software Development.
+- Website Development and Maintenance.
+- Technical Consulting and Software Projects.
+- Long-term development partnerships and support.
 
-**Kisakye Paul**  
-Full-Stack Software Developer | Web & Mobile App Developer
+Whether you are a company seeking a developer, an entrepreneur with a software idea, or an organization looking to improve its operations through technology, I would be glad to discuss how I can contribute.
+
+## Contact Information
+
+**Kisakye Paul — Software Developer**
 
 - **Email:** [kisakyepaul73@gmail.com](mailto:kisakyepaul73@gmail.com)
-- **WhatsApp:** [Chat on WhatsApp](https://wa.me/256774185964)
-- **Portfolio:** [View My Professional Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/)
-- **GitHub:** [Explore My Projects](https://github.com/pauldeveloper73)
+- **WhatsApp:** [Chat with Me](https://wa.me/256774185964)
+- **GitHub:** [github.com/pauldeveloper73](https://github.com/pauldeveloper73)
+- **Portfolio:** [View My Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/)
 
 ---
 
 <div align="center">
 
-## LET'S TURN IDEAS INTO IMPACT.
+### BUILT WITH PURPOSE. DEVELOPED WITH PRECISION. DESIGNED TO SOLVE REAL-WORLD BUSINESS CHALLENGES.
 
-**KISAKYE PAUL | SOFTWARE DEVELOPER & PROJECT OWNER**
+**Developed By: Kisakye Paul – Software Developer**
 
-_BUILT WITH PURPOSE. DEVELOPED WITH PRECISION. DESIGNED FOR REAL-WORLD BUSINESS OPERATIONS._
+[Portfolio](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/) · [GitHub](https://github.com/pauldeveloper73) · [Email](mailto:kisakyepaul73@gmail.com)
 
 </div>
