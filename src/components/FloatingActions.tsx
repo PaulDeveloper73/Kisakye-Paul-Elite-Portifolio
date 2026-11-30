@@ -38,7 +38,7 @@ const FloatingActions: React.FC = () => {
     {
       icon: <Download className="w-5 h-5" />,
       label: 'Download CV',
-      href: '/files/KisakyePaul_CV.pdf',
+      href: 'https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/Kisakye_Paul_Professional_CV.pdf',
       color: 'bg-accent2',
       download: true,
     },

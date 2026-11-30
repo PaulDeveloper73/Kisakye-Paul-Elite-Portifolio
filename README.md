@@ -31,7 +31,7 @@ I enjoy working with individuals, startups, established businesses, institutions
 
 Interested in my professional background, technical expertise, and work experience?
 
-**[DOWNLOAD MY LATEST CV (PDF)](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/Kisakye_Paul_Professional_Kisakye_Paul_Professional_CV.pdf)**
+**[DOWNLOAD MY LATEST CV (PDF)](https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/Kisakye_Paul_Professional_CV.pdf)**
 
 For a copy of the CV directly from this repository, see [`public/Kisakye_Paul_Professional_CV.pdf`](./public/Kisakye_Paul_Professional_CV.pdf).
 
