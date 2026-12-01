@@ -33,6 +33,7 @@ export interface Project {
   title: string;
   category: string;
   image: string;
+  liveUrl: string;
   description: string;
   tech: string[];
   impact?: string;

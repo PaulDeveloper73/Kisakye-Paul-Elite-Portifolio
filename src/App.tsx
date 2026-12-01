@@ -18,8 +18,6 @@ import {
   Monitor,
   Server,
   Lock,
-  ChevronLeft,
-  ChevronRight,
   AlertCircle,
   Sun,
   Moon,
@@ -50,7 +48,6 @@ const App: React.FC = () => {
   const [activeSection, setActiveSection] = useState<string>('hero');
   const [scrollProgress, setScrollProgress] = useState(0);
   const [formState, setFormState] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
-  const [carouselIndex, setCarouselIndex] = useState(0);
   const [isDarkMode, setIsDarkMode] = useState(() => {
     const saved = localStorage.getItem('theme');
     return (
@@ -162,19 +159,6 @@ const App: React.FC = () => {
       setTimeout(() => setFormState('idle'), 5000);
     }
   };
-
-  const moveCarousel = (direction: 'next' | 'prev') => {
-    if (direction === 'next') {
-      setCarouselIndex((prev) => (prev + 1) % PROJECTS.length);
-    } else {
-      setCarouselIndex((prev) => (prev - 1 + PROJECTS.length) % PROJECTS.length);
-    }
-  };
-
-  useEffect(() => {
-    const interval = setInterval(() => moveCarousel('next'), 10000);
-    return () => clearInterval(interval);
-  }, []);
 
   return (
     <div
@@ -422,80 +406,68 @@ const App: React.FC = () => {
 
       {/* Portfolio Section */}
       <section id="portfolio" className="py-28 px-6 border-b border-accent/10">
-        <div className="max-w-[1440px] mx-auto space-y-16">
+        <div className="max-w-[1440px] mx-auto space-y-12">
           <div className="text-center space-y-5 reveal active">
-            <h2 className="text-6xl md:text-9xl font-black tracking-tighter">My Projects.</h2>
-            <p className="text-xl md:text-2xl text-ink/30 font-medium max-w-3xl mx-auto">
-              Here are some apps I built. They work well and help people.
+            <h2 className="text-6xl md:text-8xl font-black tracking-tighter">Live Applications.</h2>
+            <p className="text-xl md:text-2xl text-ink/50 font-medium max-w-3xl mx-auto">
+              Explore selected applications I have designed and developed to demonstrate practical
+              software engineering, business automation, and problem-solving capabilities.
             </p>
           </div>
 
-          <div className="relative reveal active">
-            <div className="relative glass rounded-section overflow-hidden shadow-2xl border-accent/30 group/carousel bg-bg1">
-              <div
-                className="flex transition-transform duration-1000 ease-[cubic-bezier(0.23,1,0.32,1)]"
-                style={{ transform: `translateX(-${carouselIndex * 100}%)` }}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 reveal active">
+            {PROJECTS.map((project) => (
+              <article
+                key={project.id}
+                className="glass rounded-section overflow-hidden border-accent/20 shadow-xl"
               >
-                {PROJECTS.map((project) => (
-                  <div
-                    key={project.id}
-                    className="w-full shrink-0 relative h-[550px] md:h-[750px] overflow-hidden group"
-                  >
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      className="absolute inset-0 w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/10" />
-                    <div className="absolute top-6 right-6 md:top-10 md:right-10 z-20 max-w-[240px] md:max-w-[320px]">
-                      <div className="glass p-5 md:p-6 rounded-[1.5rem] backdrop-blur-xl bg-white/10 dark:bg-black/40 border border-white/20 shadow-2xl transform transition-all duration-500 group-hover:bg-white/15 dark:group-hover:bg-black/50 group-hover:-translate-y-1">
-                        <div className="text-right space-y-2">
-                          <span className="inline-block px-2.5 py-1 rounded-full bg-accent text-[9px] font-black uppercase tracking-widest text-white shadow-lg mb-1">
-                            {project.category}
-                          </span>
-                          <h3 className="text-lg md:text-2xl font-black text-white drop-shadow-md leading-tight">
-                            {project.title}
-                          </h3>
-                          <p className="text-[10px] md:text-xs text-white/90 font-medium leading-relaxed">
-                            {project.description}
-                          </p>
-                          <div className="flex flex-wrap justify-end gap-1.5 pt-2">
-                            {project.tech.slice(0, 3).map((t) => (
-                              <span
-                                key={t}
-                                className="text-[8px] font-mono font-bold bg-white/20 px-2 py-1 rounded-lg text-white border border-white/10 backdrop-blur-md"
-                              >
-                                {t}
-                              </span>
-                            ))}
-                          </div>
-                          <div className="pt-3 flex justify-end">
-                            <button className="flex items-center gap-2 text-white font-black text-[9px] uppercase tracking-widest hover:text-accent2 transition-colors">
-                              Details <ArrowRight className="w-3 h-3" />
-                            </button>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Preview ${project.title} live`}
+                  className="block aspect-video bg-white p-2 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-accent/50"
+                >
+                  <img
+                    src={project.image}
+                    alt={`${project.title} dashboard preview`}
+                    loading="lazy"
+                    className="w-full h-full object-contain"
+                  />
+                </a>
+                <div className="p-6 md:p-8 space-y-4">
+                  <p className="text-sm font-bold uppercase tracking-widest text-accent">
+                    {project.category}
+                  </p>
+                  <h3 className="text-2xl md:text-3xl font-black tracking-tight">{project.title}</h3>
+                  <p className="text-base text-ink/70 leading-relaxed">{project.description}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {project.tech.map((item) => (
+                      <span
+                        key={item}
+                        className="rounded-full bg-accent/10 px-3 py-1 text-xs font-bold text-accent"
+                      >
+                        {item}
+                      </span>
+                    ))}
                   </div>
-                ))}
-              </div>
-              <div className="absolute bottom-8 right-1/2 translate-x-1/2 md:translate-x-0 md:right-8 flex gap-3 z-30">
-                <button
-                  onClick={() => moveCarousel('prev')}
-                  className="w-12 h-12 md:w-16 md:h-16 rounded-full glass border-white/20 flex items-center justify-center text-white hover:bg-accent hover:border-accent transition-all shadow-2xl active:scale-90"
-                >
-                  <ChevronLeft className="w-6 h-6 md:w-8 md:h-8" />
-                </button>
-                <button
-                  onClick={() => moveCarousel('next')}
-                  className="w-12 h-12 md:w-16 md:h-16 rounded-full glass border-white/20 flex items-center justify-center text-white hover:bg-accent hover:border-accent transition-all shadow-2xl active:scale-90"
-                >
-                  <ChevronRight className="w-6 h-6 md:w-8 md:h-8" />
-                </button>
-              </div>
-            </div>
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 pt-2 font-black text-accent hover:text-accent3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  >
+                    View Live Application <ArrowRight className="w-4 h-4" />
+                  </a>
+                </div>
+              </article>
+            ))}
           </div>
+          <p className="mx-auto max-w-4xl text-center text-sm text-ink/50">
+            These links showcase live portfolio applications. Their deployed functionality may
+            differ from a fully configured production environment with live backend services,
+            databases, authentication, and integrations.
+          </p>
         </div>
       </section>
 

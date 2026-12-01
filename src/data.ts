@@ -177,114 +177,46 @@ export const MODULES: Module[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: 'p1',
-    title: 'Business Dashboard',
-    category: 'SaaS',
-    image:
-      'https://images.unsplash.com/photo-1551288049-bbbda536ad85?q=80&w=2070&auto=format&fit=crop',
-    description: 'A tool to manage business data.',
-    tech: ['React', 'Next.js', 'Tailwind', 'PostgreSQL'],
-    problem: 'Teams could not see growth data in real-time.',
-    impact: 'Work was finished 40% faster.',
+    id: 'school-management',
+    title: 'School Management System',
+    category: 'Education Technology',
+    image: 'https://github.com/PaulDeveloper73/school-app/raw/main/assets/dashboard-preview.png',
+    liveUrl: 'https://pauldeveloper73.github.io/school-app/',
+    description:
+      'A school management application designed to support digital school operations, organize information, and streamline administrative and academic workflows.',
+    tech: ['School Administration', 'Business Automation'],
   },
   {
-    id: 'p2',
-    title: 'Global Online Shop',
-    category: 'Shopping',
+    id: 'pharmapro',
+    title: 'PharmaPro — Pharmacy Management System',
+    category: 'Healthcare Technology',
     image:
-      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop',
-    description: 'A fast shop with global payments.',
-    tech: ['Next.js', 'Stripe', 'MongoDB', 'AI Search'],
-    problem: 'Sales were lost due to slow checkout.',
-    impact: 'Sales went up by 25%.',
+      'https://github.com/PaulDeveloper73/pharmacy-app/raw/main/assets/PharmaPro%20Pharmacy%20Dashboard.png',
+    liveUrl: 'https://pauldeveloper73.github.io/pharmacy-app/',
+    description:
+      'A pharmacy management application designed to support pharmacy operations through product and inventory management, point-of-sale workflows, sales operations, and business visibility.',
+    tech: ['Pharmacy Management', 'POS & Inventory'],
   },
   {
-    id: 'p3',
-    title: 'Admin Command Center',
-    category: 'Enterprise',
+    id: 'vetprocare',
+    title: 'VetProCare — Veterinary Management System',
+    category: 'Veterinary Technology',
     image:
-      'https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=2070&auto=format&fit=crop',
-    description: 'Control company tools in one place.',
-    tech: ['TypeScript', 'Node.js', 'PostgreSQL', 'Docker'],
-    problem: 'Internal tracking was slow and manual.',
-    impact: 'Costs went down by 15%.',
+      'https://github.com/PaulDeveloper73/vetprocare-website/raw/main/assets/VetProCare%20Veterinary%20Dashboard.png',
+    liveUrl: 'https://pauldeveloper73.github.io/vet-app/',
+    description:
+      'A veterinary clinic management application designed to organize animal-care records, clinic workflows, inventory, sales, and day-to-day operational activities.',
+    tech: ['Clinic Management', 'Business Operations'],
   },
   {
-    id: 'p4',
-    title: 'Safe Health App',
-    category: 'Health',
-    image:
-      'https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070&auto=format&fit=crop',
-    description: 'Private talk for doctors and patients.',
-    tech: ['React', 'HIPAA Secure', 'Node.js', 'Prisma'],
-    problem: 'Health data was hard to access safely.',
-    impact: '10,000 daily active users.',
-  },
-  {
-    id: 'p5',
-    title: 'Seller Marketplace',
-    category: 'Business',
-    image:
-      'https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2070&auto=format&fit=crop',
-    description: 'A place where many people sell items.',
-    tech: ['Next.js', 'Tailwind CSS', 'PostgreSQL', 'Redux'],
-    problem: 'Small sellers could not list items online.',
-    impact: '500 sellers joined fast.',
-  },
-  {
-    id: 'p6',
-    title: 'Fintech Dashboard',
-    category: 'Finance',
-    image:
-      'https://images.unsplash.com/photo-1611974714851-eb6051612253?q=80&w=2070&auto=format&fit=crop',
-    description: 'Track your money and investments safely.',
-    tech: ['React', 'AI Analytics', 'AWS', 'WebSockets'],
-    problem: 'Users needed one view for all assets.',
-    impact: 'Users manage $50 million here.',
-  },
-  {
-    id: 'p7',
-    title: 'Cargo Tracking Site',
-    category: 'Logistics',
-    image:
-      'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop',
-    description: 'Track cargo anywhere in real-time.',
-    tech: ['Node.js', 'Google Maps API', 'MongoDB', 'IoT'],
-    problem: 'Items were lost during shipping.',
-    impact: 'Losses went down by 90%.',
-  },
-  {
-    id: 'p8',
-    title: 'Luxury Booking',
-    category: 'Travel',
-    image:
-      'https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=2070&auto=format&fit=crop',
-    description: 'Easy booking for fancy hotels.',
-    tech: ['React', 'PostgreSQL', 'Stripe', 'Redis'],
-    problem: 'Booking errors made people unhappy.',
-    impact: 'Always online, zero errors.',
-  },
-  {
-    id: 'p9',
-    title: 'Smart Work Helper',
-    category: 'SaaS',
-    image:
-      'https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop',
-    description: 'A tool to help teams manage tasks.',
-    tech: ['React', 'OpenAI API', 'Zustand', 'Prisma'],
-    problem: 'Teams spent too much time on admin.',
-    impact: 'Saved teams 10 hours a week.',
-  },
-  {
-    id: 'p10',
-    title: 'Corporate Portal',
-    category: 'Enterprise',
-    image:
-      'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop',
-    description: 'A fast site for a shipping firm.',
-    tech: ['Next.js', 'Tailwind', 'WordPress CMS', 'SEO'],
-    problem: 'Old site was slow on mobile.',
-    impact: 'Site rank went up by 60%.',
+    id: 'salary-calculator',
+    title: 'Salary Calculator',
+    category: 'Financial Technology',
+    image: 'https://github.com/PaulDeveloper73/salary-calculator/raw/main/assets/dashboard.jpg',
+    liveUrl: 'https://pauldeveloper73.github.io/salary-calculator/',
+    description:
+      'A salary calculation application that demonstrates automated financial calculations and salary breakdown workflows.',
+    tech: ['Payroll Tools', 'Business Utilities'],
   },
 ];
 
