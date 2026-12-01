@@ -439,7 +439,9 @@ const App: React.FC = () => {
                   <p className="text-sm font-bold uppercase tracking-widest text-accent">
                     {project.category}
                   </p>
-                  <h3 className="text-2xl md:text-3xl font-black tracking-tight">{project.title}</h3>
+                  <h3 className="text-2xl md:text-3xl font-black tracking-tight">
+                    {project.title}
+                  </h3>
                   <p className="text-base text-ink/70 leading-relaxed">{project.description}</p>
                   <div className="flex flex-wrap gap-2">
                     {project.tech.map((item) => (
